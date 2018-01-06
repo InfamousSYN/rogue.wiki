@@ -1,4 +1,5 @@
 ## IEEE 802.11 Protocol Usage
+Below is examples of the minimum requirements for selecting a 802.11 protocol (--hw-mode/-H). However, some additional arguments may also be supported by the toolkit to allow for fine-tuning.
 
 ### 802.11b
 ```
@@ -49,6 +50,7 @@ python rogue.py -I wlan0 -H ac -C 36 --auth open --internet
 ```
 
 ## Authentication Mode Usage
+Below is examples of the minimum requirements for selecting a authentication method. However, some additional arguments may also be supported by the toolkit for each method to allow for fine-tuning.
 
 ### OPEN
 ```
