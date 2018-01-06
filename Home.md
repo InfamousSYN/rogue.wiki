@@ -1,7 +1,3 @@
-The Rogue Toolkit
-=================
-
-## Introduction
 The Rogue Toolkit is an extensible toolkit aimed at providing penetration testers an easy-to-use platform to deploy software-defined Access Points (AP) for the purpose of conducting penetration testing and red team engagements. By using Rogue, penetration testers can easily perform targeted evil twin attacks against a variety of wireless network types. 
 
 Rogue was originally forked from s0lst1c3's [eaphammer](https://github.com/s0lst1c3/eaphammer) project. The fundamental idea of the Rogue toolkit was to leverage the core concept of the eaphammer project in a significantly different way to allow for flexibility, integration and adaption to future changes to the 802.11 standards and supporting tools. Rogue is suited for the the following cases: 
