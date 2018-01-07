@@ -3,7 +3,7 @@ This toolkit has been designed and tested on Kali Linux.
 ```
 git clone https://github.com/InfamousSYN/rogue.git
 cd ./rogue
-pytho install.py
+python install.py
 ```
 
 ## Dependencies
