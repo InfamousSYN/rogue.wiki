@@ -40,7 +40,7 @@ python rogue.py -I wlan0 -H n --freq 5 -C 36 --auth open --internet
 
 ### 802.11ac
 ```
-python rogue.py -I wlan0 -H ac -C 36 --auth open --internet
+python rogue.py -I wlan0 -H ac -C 36 --auth open --internet --ht-mode 2 --require-ht --wmm-enabled --disable-short20 --disable-short40
 ```
 
 ```
