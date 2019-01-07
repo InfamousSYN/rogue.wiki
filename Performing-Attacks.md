@@ -2,6 +2,7 @@
 ```
 python rogue.py -i wlan0 -h g -c 6 --auth open --internet --karma
 ```
+When performing the Karma attack, rogue will listen for probe requests, intercept the request packet and responds with a probe response. KARMA-vulnerable clients will then begin the association process automatically.
 
 ### Performing hidden ESSID attacks
 ```
